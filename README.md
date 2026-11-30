@@ -1,11 +1,11 @@
-# left_autoclicker
+# left_autoclicker_gui
 
-Windows 10 left-click auto clicker in Rust.
+Windows 10 left-click auto clicker with an egui GUI.
 
-- Hold LEFT mouse button: rapid left clicks (default 15/sec)
-- Hold RIGHT mouse button: auto clicker paused
-- F8: exit
+Modes
+- Hold LEFT: spams left clicks; holding RIGHT pauses it
+- Only while RIGHT is held: spams left clicks only while RIGHT is down
+  (optional: also require LEFT held)
 
-Run: `left_autoclicker.exe 15` (number = clicks per second, 1-100)
-
-Build: `cargo build --release`
+F8 exits. Only left clicks are ever sent (never keys).
+Build: cargo build --release
